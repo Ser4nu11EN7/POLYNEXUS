@@ -1,5 +1,4 @@
-<div align="center">
-  <img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+
 
   <h1>POLYNEXUS</h1>
   <p>Polymarket 链上数据可视化 DApp · 大户追踪器 & 市场情绪雷达</p>
