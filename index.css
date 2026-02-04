@@ -1,0 +1,16 @@
+.scrollbar-stable {
+  scrollbar-gutter: stable;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+#root {
+  flex: 1 1 auto;
+  display: flex;
+  min-width: 0;
+}
